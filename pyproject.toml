@@ -7,7 +7,7 @@ members = ["services/backend"]
 [dependency-groups]
 # Tools shared by all Python services.
 dev = [
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     "tach>=0.35.3",
 ]
 
