@@ -8,15 +8,15 @@
     "still": "remotion still"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.543",
-    "@remotion/tailwind-v4": "4.0.543",
-    "remotion": "4.0.543",
+    "@remotion/cli": "4.0.547",
+    "@remotion/tailwind-v4": "4.0.547",
+    "remotion": "4.0.547",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "@remotion/bundler": "4.0.543"
+    "@remotion/bundler": "4.0.547"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.1",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2"
   }
