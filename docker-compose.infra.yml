@@ -22,7 +22,7 @@ services:
       retries: 20
 
   valkey:
-    image: valkey/valkey:9.1.3-alpine
+    image: valkey/valkey:9.2.0-alpine
     ports:
       - "${VALKEY_PORT:-6380}:6379"
     healthcheck:
