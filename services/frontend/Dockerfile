@@ -5,7 +5,7 @@
 # Base images are pinned to exact versions in the FROM lines, where Dependabot updates them.
 # Keep Node and pnpm in line with mise.toml.
 
-FROM node:26.13.1-slim AS build
+FROM node:26.14.0-slim AS build
 RUN npm install --global pnpm@12.11.2
 WORKDIR /repo
 COPY package.json pnpm-workspace.yaml pnpm-lock.yaml ./
@@ -15,7 +15,7 @@ RUN --mount=type=cache,target=/root/.local/share/pnpm/store \
 COPY services/frontend services/frontend
 RUN pnpm --filter frontend build
 
-FROM nginx:1.30.6-alpine
+FROM nginx:1.31.0-alpine
 # nginx renders /etc/nginx/templates/*.template into conf.d/ at startup.
 COPY services/frontend/nginx.conf.template /etc/nginx/templates/default.conf.template
 # Same port as the Vite dev server.
